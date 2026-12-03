@@ -46,9 +46,9 @@ werhd.deploy([mcv.id])
 
 fork该项目，命名为 你的名字.github.io，例如 ra2web.github.io
 
-正如你所见，这个项目的名字就符合这个域名规则。那么，此时的你可以访问 [https://ra2web.github.io](https://pc267.github.io/ra2web/) 来游玩网页红井拉
+正如你所见，这个项目的名字就符合这个域名规则。那么，此时的你可以访问 [https://pc267.github.io/ra2web/]来游玩网页红井拉
 
-当前本项目同样可以通过github pages访问，地址就是 [https://ra2web.github.io](https://pc267.github.io/ra2web/)
+当前本项目同样可以通过github pages访问，地址就是 https://pc267.github.io/ra2web/
 
 ### 腾讯云EdgeOne Pages
 
