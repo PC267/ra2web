@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "runtimeNaming": "fixed-version-query",
   "appVersion": "0.87.3",
-  "assetVersion": "0.87.3-racc8617",
+  "assetVersion": "0.87.3-racc5a19",
   "runtimeVersions": {
     "js/vendor.js": "d04a5e6829cb25a3b550d8eba70f04ca3595561b79215637b48825a9e46f1c69"
   },
@@ -57,8 +57,8 @@
     "file-explorer.css": {
       "fileName": "file-explorer.css",
       "bytes": 35217,
-      "sha256": "d596f0c54e4c751969ba70ae84613af652f87de8de54c36156b5e1fa3412a119",
-      "integrity": "sha384-goW8vuoI54kqXuN+9Gyra/fi4zFZLK1NlZK2C65yMeo7KVceyCAYevlFN8XIu+jG"
+      "sha256": "9f33f96577d3ee49a422b77224d3db62f529c31eab262a1824cd1692bbbe75ce",
+      "integrity": "sha384-jleyK4EkPTsQXhO62tlVTCnmWNuWJdAo2lK8h3KN5gmGEtkDTLD3TgMh7gPN26fG"
     }
   },
   "files": {
@@ -139,8 +139,8 @@
     },
     "index.html": {
       "bytes": 45649,
-      "sha256": "2f0e370fd08d411bc66272083d1559772abd06e11c5d93fe3bf1feecbbee2bae",
-      "integrity": "sha384-z44HU+Dww0uSU1S8bs+z5V6NH6SiKoD4EnercjF9kqbQ53AEqKmjoA5pK1ZPCmSx"
+      "sha256": "3c965baab77b6d18edcc4baf57fd9a252358a348d94e7167776bf2005374cac7",
+      "integrity": "sha384-O1WW03+SAxI7DAvoiT5L7hdYOIAYoW+qkDP7L4TDfG78m+2kLj1n+M8J6xJzg69G"
     },
     "js/7zz.wasm": {
       "bytes": 1651931,
@@ -153,24 +153,24 @@
       "integrity": "sha384-sySuK8z3Su51RuorsADXnjAJUgv56Xyx16mBj8BpLJ2yJIX5G9MoP887ubEWXlvj"
     },
     "js/app.js": {
-      "bytes": 2922676,
-      "sha256": "2889e0abeb42e12e0e29d65c5d8f086f51e532ababd8c1a69fe7ea6169a4623d",
-      "integrity": "sha384-okqys0lYNioLx0ZK+Fl9PezFOpfugxI+eJ0z46BLOG+rNHawiMZ82R1UlgHetvRH"
+      "bytes": 2926940,
+      "sha256": "dea0a6396ab8791084bae5c3c6abeffb8858f0ab18b1a1e83fcba615ba815968",
+      "integrity": "sha384-khYc7g+NJm2tSnUY2UboiOjy7DVw782gqPPqyYOcmnnx6+Y9/e/nwGSLz4IVqspl"
     },
     "js/bot1.js": {
       "bytes": 58742,
-      "sha256": "916b45387c31583b57f264f058a05fd9773a5dcb7b6340a5f34d482cb58a8255",
-      "integrity": "sha384-x0HaDjfY8D1N87ifYsB9QgXeL+/A/gcO/aiZ+ZXQdLOGk7k4Bjs0EPjINLd0BLp6"
+      "sha256": "b571fa90e313dc02f0ca1d29b884b6748e7b7790288ce6d88b0a655c9b7454ba",
+      "integrity": "sha384-My6VxwTDBV13ttLLauq5R9WqGV9tmWaZXF0b5spgZ+3d9I1/7WHJVxl0dwWAhNrk"
     },
     "js/bot2.js": {
       "bytes": 93627,
-      "sha256": "b1d365369dca0d24300547a1099e3cdc29ed0f1a311c8dd6e1169ad93fd71154",
-      "integrity": "sha384-xM5RYz9zKcjaDXMGjkKgJ9go5i1phXnuoJOsZRUVHA1BNA1MJYqksvIZWZGbbXIp"
+      "sha256": "7d7b4be802e2752118287981104996bef1fa695295a815f3362c8afc98b3a0e9",
+      "integrity": "sha384-kQk2i0nQUXLXJ2YAQKXxKhNbHd+PtaEGPQIuYvMs6RSqJyUSHJTAcbtKrcjvFXvO"
     },
     "js/bot3.js": {
       "bytes": 863432,
-      "sha256": "49da72f910817e0e0c853af0330ae750c162f3ed1ef9b5dda324644fc7e60f3f",
-      "integrity": "sha384-4YFRU+S1nH16LsJF9P10rT0WCO6Sgm+TpxWZ/8HfTvUHwtkIBNYCIzpfNXeQ6UIm"
+      "sha256": "28b57503e4c07370c099e1839ceda2b6a123fd452d20fd3558f984b4153bc6df",
+      "integrity": "sha384-seHMsTvvia2nf+0a9kx9h9qs84C6DT4COKv4Iia+E2HiDQJnybTHPGJAVTygJCJ9"
     },
     "js/ffmpeg-core.js": {
       "bytes": 70209,
@@ -184,18 +184,18 @@
     },
     "js/ffmpeg.js": {
       "bytes": 21469,
-      "sha256": "1f2d3607c2a1b7060b9fe425ea8eb20761011c87066bc2fa5d8e8e0e32d0788e",
-      "integrity": "sha384-I0XmeyLy5XV0OaKWG5Elw2cSw9KwXtXFcAyYZD5TY5wEXQYg0iyPb8MPwm04seec"
+      "sha256": "10ccbee303a49b722a9343ae6181890616777ff26f73eacbd8981a48e4f41389",
+      "integrity": "sha384-2+L9DVmzbfZvQft1tLL5KBMRBfCH7TLQRRFkzeCyfe7g0FTM28jpNEI7RaY94ND8"
     },
     "js/file-explorer.css": {
       "bytes": 35217,
-      "sha256": "d596f0c54e4c751969ba70ae84613af652f87de8de54c36156b5e1fa3412a119",
-      "integrity": "sha384-goW8vuoI54kqXuN+9Gyra/fi4zFZLK1NlZK2C65yMeo7KVceyCAYevlFN8XIu+jG"
+      "sha256": "9f33f96577d3ee49a422b77224d3db62f529c31eab262a1824cd1692bbbe75ce",
+      "integrity": "sha384-jleyK4EkPTsQXhO62tlVTCnmWNuWJdAo2lK8h3KN5gmGEtkDTLD3TgMh7gPN26fG"
     },
     "js/file-explorer.js": {
       "bytes": 111678,
-      "sha256": "516daf019ff56beb00905931861a972b067b9b5a8ae96388c5b4aa66b038026f",
-      "integrity": "sha384-blEsD35B63rn9dp4P8tHsrVZ8VHZOeu/cDL1Ji8brummcUjdbUizI8a1z+n96Xjz"
+      "sha256": "73fc61e9bc00b2bc79a643be15505f8cfb11005ff975a5a3b8fda19e81ead492",
+      "integrity": "sha384-P1PMmHo4KCFYD8KblClet8Gnot6bFWHVRlVQ8jVr0X+lYlq/ZMKHzJ3UYCIOIGT6"
     },
     "js/fileexplorer_actions.woff": {
       "bytes": 1,
@@ -209,13 +209,13 @@
     },
     "js/race-core.js": {
       "bytes": 49714,
-      "sha256": "5bba69a05ece5a1709fbfdc9068ed60863777d4b2b2f3bcca4614508b0b08bed",
-      "integrity": "sha384-cFHQqeLKk62GGkyxyHwCeH+NrK0eeOlwej1cXb9OKsn6+mZ+zqgMLYxRsI1t1Bcp"
+      "sha256": "15db05950326fb5813f986e61f797bfb4399f670c693cee854bf47dc83466907",
+      "integrity": "sha384-iOQdWJMYG4qVuizpCAqDNXAepeXm0PEYWcY4U3gAQxYW0Nk3kc8wqkSiBioi4XYg"
     },
     "js/race-ui.js": {
       "bytes": 149900,
-      "sha256": "50c23d3d4ef6c4da973ce4c7667124e573e971aab2700420202cfd47416bc791",
-      "integrity": "sha384-gUD3ynO9quIpvCNu9lj3FcSGu32m1msNUJWo2ZjWDhF4ZW1TX3F7wMKlDBuDyh8s"
+      "sha256": "8cc042f86ef2eb27ade04f8343781e69abb225fc2fc769750f5bb0bac1ac55e3",
+      "integrity": "sha384-QQdrPThQht1FUJ2qYIZUIL3fnv6JqkA7xkriA+P+6dcgHciwbS0X3DH4tskp/ha6"
     },
     "js/vendor.js": {
       "bytes": 1256111,
@@ -224,13 +224,13 @@
     },
     "js/watchdog.js": {
       "bytes": 2385,
-      "sha256": "75e7db000db2372383fc1038faec805366042ab5632c7200b275aa8d4743c3cd",
-      "integrity": "sha384-JvfgOqwtj95PoNbvOTBdByzYuVnVeHTR8IdNV3UME1W+o31dzrhQb35J3fA1DgkX"
+      "sha256": "4a63661c4f06a2bf4cda712ef7f0c9561fdd138a52bea1a44616f3fb460e8549",
+      "integrity": "sha384-X0w1vVgZ2ww2sX0B38k7lGFLJ1vbQ8FCgf1GsSFyOS6bHLWRjr2hjK2lq9zhtctt"
     },
     "js/worker.js": {
       "bytes": 638056,
-      "sha256": "3cdfd6f8f092d2304dcb57644678e7db39f48c17d0a6c1a712afa2826e90ca9a",
-      "integrity": "sha384-tujp1k+ostluEfbEGraCkwpF8X2kcmIdXTjwdackioqmMOePZa0NtFwsA4HNmUGS"
+      "sha256": "87ce1d827d812ea076e5d7382cb2a60ec24f62c220c45930ae0cc5974a06c3a7",
+      "integrity": "sha384-bMJP+NOGYA8D3p7erStkVi4mXpWPz+HB/+kMDsZNS1V49xfpsCRPWLEKL5kWLC9T"
     },
     "manifest.webmanifest": {
       "bytes": 741,
