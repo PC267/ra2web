@@ -1,5 +1,5 @@
 ;(function () {
-    const actual = "0.87.3-r901ab71";
+    const actual = "0.87.3-racc5a19";
     const url = new URL(import.meta.url);
     const requested = url.searchParams.get('v');
     const page = typeof window !== 'undefined' && window.__ra2webStartupDiagnostic?.snapshot().assetVersion;
